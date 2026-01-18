@@ -1,0 +1,12 @@
+{% extends "Base.html" %}
+
+{% block content %}
+<h2>Signup</h2>
+
+<form action="{{ url_for('thankyou') }}" method="get">
+    <input type="text" name="first" placeholder="First name" required>
+    <input type="text" name="last" placeholder="Last name" required>
+    <button type="submit">Submit</button>
+</form>
+
+{% endblock %}
